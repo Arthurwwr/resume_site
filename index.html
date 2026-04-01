@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wenrui Wu | Resume</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --card: rgba(255,255,255,0.06);
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --line: rgba(255,255,255,0.12);
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --shadow: 0 20px 40px rgba(0,0,0,0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(160deg, #020617 0%, #0f172a 45%, #111827 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      background: rgba(2, 6, 23, 0.72);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      padding: 72px 0 40px;
+    }
+
+    .hero-card {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 28px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4vw, 3.5rem);
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin-bottom: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+    }
+
+    .btn-primary:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: rgba(255,255,255,0.03);
+    }
+
+    .btn-secondary:hover {
+      text-decoration: none;
+      background: rgba(255,255,255,0.07);
+    }
+
+    .contact-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      align-self: stretch;
+    }
+
+    .contact-card h3 {
+      margin-bottom: 16px;
+      font-size: 1.15rem;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .section {
+      padding: 26px 0;
+    }
+
+    .section-title {
+      font-size: 1.7rem;
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: rgba(34, 197, 94, 0.12);
+      color: #86efac;
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline-item {
+      padding: 20px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .timeline-item ul {
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    .timeline-item li + li {
+      margin-top: 8px;
+    }
+
+    .project-links {
+      margin-top: 12px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    footer {
+      padding: 36px 0 50px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-card,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-inner {
+        gap: 16px;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero-card,
+      .card,
+      .contact-card {
+        padding: 20px;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">Wenrui Wu</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-card">
+        <div>
+          <span class="tag">Computer Science Graduate</span>
+          <h1>Hi, I'm Wenrui Wu</h1>
+          <p>
+            Computer Science graduate from Western University with experience in software development,
+            backend services, databases, testing, and cloud deployment. Interested in software engineering,
+            IT support, and entry-level developer roles.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:wuwenrui555@gmail.com">Contact Me</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/wenrui-wu-692426280" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="contact-card" id="contact">
+          <h3>Quick Info</h3>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:wuwenrui555@gmail.com">wuwenrui555@gmail.com</a></li>
+            <li><strong>Phone:</strong> 416-677-7721</li>
+            <li><strong>Location:</strong> Ontario, Canada</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/wenrui-wu-692426280" target="_blank">View Profile</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>
+          I recently completed a Bachelor of Computer Science at Western University. My background includes
+          Java, Python, C/C++, Lua, MySQL, SQL, HTML/CSS, AWS, and GitHub. I have built academic and team projects
+          involving microservices, databases, testing, and game-related development, and I enjoy learning practical
+          tools that help improve reliability, usability, and maintainability.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <h3>Western University</h3>
+        <div class="meta">Bachelor of Computer Science (Specialization in Computer Science) | 2020 - 2025</div>
+        <p>
+          Relevant coursework: Object-Oriented Design and Analysis, Operating Systems, Network Security,
+          Image Compression, Software Design and Architecture, Specification Testing and Quality, Intermediate German.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="skills">
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">C/C++</span>
+            <span class="skill">Lua</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
