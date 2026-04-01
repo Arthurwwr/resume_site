@@ -118,6 +118,7 @@
       margin-bottom: 18px;
     }
 
+    /* Main action buttons in hero section */
     .hero-actions {
       display: flex;
       gap: 14px;
@@ -131,16 +132,6 @@
       border-radius: 12px;
       font-weight: 700;
       transition: 0.2s ease;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #082f49;
-    }
-
-    .btn-primary:hover {
-      text-decoration: none;
-      transform: translateY(-1px);
     }
 
     .btn-secondary {
@@ -290,15 +281,15 @@
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
+        <a href="#work-experience">Experience</a>
+        <a href="#academic-projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
+    <!-- Hero section -->
     <section class="hero container">
       <div class="hero-card">
         <div>
@@ -309,8 +300,11 @@
             backend services, databases, testing, and cloud deployment. Interested in software engineering,
             IT support, and entry-level developer roles.
           </p>
+
+          <!-- Hero action buttons -->
           <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:wuwenrui555@gmail.com">Contact Me</a>
+            <a class="btn btn-secondary" href="#work-experience">Work Experience</a>
+            <a class="btn btn-secondary" href="#academic-projects">Academic Projects</a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/wenrui-wu-692426280" target="_blank">LinkedIn</a>
           </div>
         </div>
@@ -322,12 +316,13 @@
             <li><strong>Phone:</strong> 416-677-7721</li>
             <li><strong>Location:</strong> Ontario, Canada</li>
             <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/wenrui-wu-692426280" target="_blank">View Profile</a></li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Arthurwwr" target="_blank">github.com/Arthurwwr</a></li>
           </ul>
         </aside>
       </div>
     </section>
 
+    <!-- About section -->
     <section class="section container" id="about">
       <h2 class="section-title">About Me</h2>
       <div class="card">
@@ -340,6 +335,7 @@
       </div>
     </section>
 
+    <!-- Education section -->
     <section class="section container" id="education">
       <h2 class="section-title">Education</h2>
       <div class="card">
@@ -352,6 +348,7 @@
       </div>
     </section>
 
+    <!-- Skills section -->
     <section class="section container" id="skills">
       <h2 class="section-title">Skills</h2>
       <div class="grid-2">
@@ -364,3 +361,80 @@
             <span class="skill">Lua</span>
             <span class="skill">HTML</span>
             <span class="skill">CSS</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Technologies & Tools</h3>
+          <div class="skills">
+            <span class="skill">MySQL</span>
+            <span class="skill">SQL</span>
+            <span class="skill">AWS</span>
+            <span class="skill">GitHub</span>
+            <span class="skill">Git</span>
+            <span class="skill">Kubernetes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work experience section -->
+    <section class="section container" id="work-experience">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Quality Control / Data Verification Intern</h3>
+          <div class="meta">Greater Bay Area National Center of Technology Innovation, Guangzhou | 2024</div>
+          <ul>
+            <li>Reviewed and verified industrial component data to improve accuracy and consistency.</li>
+            <li>Standardized Excel workbook formats across large sets of files to support internal workflows.</li>
+            <li>Updated and cleaned over 200 workbooks as part of quality and documentation support tasks.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic project experience section -->
+    <section class="section container" id="academic-projects">
+      <h2 class="section-title">Academic Project Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Stock Microservice System</h3>
+          <div class="meta">Java | Kubernetes | Cloud Deployment</div>
+          <ul>
+            <li>Developed project documentation and implemented the Subscription Service in Java, enabling users to manage subscription preferences.</li>
+            <li>Assisted with containerizing services and deploying them on Kubernetes within a cloud environment, ensuring scalable and reliable service operation.</li>
+            <li>Delivered a project presentation explaining the system architecture and workflow across key services, including the Subscription Service, User Registry Service, and Stock Performance Service.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <h3>ATM Testing Project</h3>
+          <div class="meta">Java | Software Testing</div>
+          <ul>
+            <li>Worked on black-box and white-box testing for an ATM system.</li>
+            <li>Designed and validated logic for withdrawal, deposit, and transfer fee scenarios.</li>
+            <li>Improved understanding of software quality, test coverage, and edge-case validation.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Mini Game Project</h3>
+          <div class="meta">Team Project | UI Development</div>
+          <ul>
+            <li>Built UI-related features for a Mario-style mini game in a five-person team project.</li>
+            <li>Implemented menu and pause-related interactions, including user-facing controls.</li>
+            <li>Presented the project demo and collaborated on gameplay polish.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Wenrui Wu. Built with HTML and CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
